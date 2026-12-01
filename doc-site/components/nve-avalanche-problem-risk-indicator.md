@@ -15,67 +15,20 @@ outline: [2, 3]
 
 </CodeExamplePreview>
 
-Indikatorene har forskjellig skala. Du styrer hvilken indikator du vil vise med å sette en eller flere av dem: `triggerSensitivityId`, `propagationId` og `destructiveSizeId`.
+Du styrer hvilken indikator du vil vise med å sette en eller flere av dem: `triggerSensitivityId`, `propagationId` og `destructiveSizeId`.
+ID'en som du setter refererer til en skala for aktuell indikatorer. Det er ikke en verdi, men en unik ID. Eksempler på hvilke ID'er du kan bruke finner du lenger ned på siden.
+
 Slik ser det ut når du bare viser en enkelt indikator:
 
 <CodeExamplePreview>
 
 ```html
-<nve-avalanche-problem-risk-indicator expanded destructiveSizeId="4"></nve-avalanche-problem-risk-indicator>
+<nve-avalanche-problem-risk-indicator destructiveSizeId="4"></nve-avalanche-problem-risk-indicator>
 ```
 
 </CodeExamplePreview>
 
-## Eksempler
-
-Legg eksempler på funksjonalitet her. Hvert tema skal ha egen overskrift på nivå 3.
-
-### Vis eller skjul beskrivelse
-
-Sett `expanded` til "true" for å vise beskrivelsen med en gang.
-
-<CodeExamplePreview>
-
-```html
-<nve-avalanche-problem-risk-indicator
-  expanded
-  triggerSensitivityId="3"
-  propagationId="2"
-  destructiveSizeId="3"
-></nve-avalanche-problem-risk-indicator>
-```
-
-</CodeExamplePreview>
-
-### Språk
-
-Sett `lang` til noe som starter med "en" for å vise engelske tekster.
-
-<CodeExamplePreview>
-
-```html
-<nve-avalanche-problem-risk-indicator
-  lang="en"
-  triggerSensitivityId="3"
-  propagationId="2"
-  destructiveSizeId="3"
-></nve-avalanche-problem-risk-indicator>
-```
-
-</CodeExamplePreview>
-
-<CodeExamplePreview>
-
-```html
-<nve-avalanche-problem-risk-indicator
-  lang="en-GB"
-  triggerSensitivityId="1"
-  propagationId="1"
-  destructiveSizeId="1"
-></nve-avalanche-problem-risk-indicator>
-```
-
-</CodeExamplePreview>
+## Indikatorer
 
 ### Utløsbarhet
 
@@ -187,6 +140,53 @@ Hvis du bruker ID'er som ikke finnes, vises ingenting.
   triggerSensitivityId="42"
   propagationId="42"
   destructiveSizeId="42"
+></nve-avalanche-problem-risk-indicator>
+```
+
+</CodeExamplePreview>
+
+## Vis eller skjul beskrivelse
+
+Sett `expanded` til "true" for å vise beskrivelsen med en gang.
+
+<CodeExamplePreview>
+
+```html
+<nve-avalanche-problem-risk-indicator
+  expanded
+  triggerSensitivityId="3"
+  propagationId="2"
+  destructiveSizeId="3"
+></nve-avalanche-problem-risk-indicator>
+```
+
+</CodeExamplePreview>
+
+## Språk
+
+Sett `lang` til noe som starter med "en" for å vise engelske tekster. Så både "en", "en-GB", "english" og "engelsk" vil gi engelske tekster.
+
+<CodeExamplePreview>
+
+```html
+<nve-avalanche-problem-risk-indicator
+  lang="en"
+  triggerSensitivityId="3"
+  propagationId="2"
+  destructiveSizeId="3"
+></nve-avalanche-problem-risk-indicator>
+```
+
+</CodeExamplePreview>
+
+<CodeExamplePreview>
+
+```html
+<nve-avalanche-problem-risk-indicator
+  lang="en-GB"
+  triggerSensitivityId="1"
+  propagationId="1"
+  destructiveSizeId="1"
 ></nve-avalanche-problem-risk-indicator>
 ```
 

@@ -23,8 +23,9 @@ interface RiskLevel {
 const riskIndicators = texts as RiskLevel[];
 
 /**
- * Viser utløsbarhet, utbredelse og forventet skredstørrelse for et snøskredproblem.
- * ID'ene for de ulike risikofaktorene kan vises sammen eller separat.
+ * Brukes til å vise hvor farlig et snøskredproblem kan være.
+ * Den består av tre indikatorer, en for hver av disse risikofaktorene: Utløsbarhet, utbredelse og forventet skredstørrelse.
+ * De ulike indikatorene kan vises sammen eller separat.
  */
 @customElement('nve-avalanche-problem-risk-indicator')
 export default class NveAvalancheProblemRiskIndicator extends LitElement implements INveComponent {

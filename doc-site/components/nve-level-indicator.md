@@ -6,10 +6,7 @@ outline: [2, 3]
 <CodeExamplePreview>
 
 ```html
-<nve-level-indicator
-  value="3"
-  label="Snøskred kan bli store nok til å begrave en bil"
-></nve-level-indicator>
+<nve-level-indicator value="3" label="Snøskred kan bli store nok til å begrave en bil"></nve-level-indicator>
 ```
 
 </CodeExamplePreview>
@@ -18,13 +15,12 @@ outline: [2, 3]
 
 ### Skala
 
-Bruk `scale` for bestemme hvor mange segmenter vi skal ha. 5 er standard.
+Bruk `scale` for bestemme hvor mange segmenter vi skal ha. Verdien 5 er standard.
 
 <CodeExamplePreview>
 
 ```html
-<nve-level-indicator scale="2"></nve-level-indicator>
-<nve-level-indicator></nve-level-indicator>
+<nve-level-indicator scale="2"></nve-level-indicator> <nve-level-indicator></nve-level-indicator>
 ```
 
 </CodeExamplePreview>
@@ -34,6 +30,7 @@ Bruk `scale` for bestemme hvor mange segmenter vi skal ha. 5 er standard.
 <CodeExamplePreview>
 
 ```html
+<!-- Alle disse verdiene blir ignorert og gir derfor scale="5" -->
 <nve-level-indicator scale="0"></nve-level-indicator>
 <nve-level-indicator scale="3.14"></nve-level-indicator>
 <nve-level-indicator scale="-1"></nve-level-indicator>
@@ -43,9 +40,19 @@ Bruk `scale` for bestemme hvor mange segmenter vi skal ha. 5 er standard.
 
 </CodeExamplePreview>
 
+Det er ingen øvre begrensning, men komponenten brekker ikke over flere linjer om den tar for mye plass.
+
+<CodeExamplePreview>
+
+```html
+<nve-level-indicator scale="50"></nve-level-indicator>
+```
+
+</CodeExamplePreview>
+
 ### Nivå
 
-Bruk `value` for å sette nivå. 0 er standard.
+Bruk `value` for å sette nivå. Verdien 0 er standard.
 
 <CodeExamplePreview>
 
