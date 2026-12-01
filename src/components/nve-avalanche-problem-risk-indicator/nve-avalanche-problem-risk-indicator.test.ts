@@ -34,7 +34,7 @@ describe('nve-avalanche-problem-risk-indicator', () => {
     const el = await fixture<NveAvalancheProblemRiskIndicator>(
       html`<nve-avalanche-problem-risk-indicator destructiveSizeId="2"></nve-avalanche-problem-risk-indicator>`
     );
-    const indicator = el.shadowRoot?.querySelector('nve-segmented-level-indicator');
+    const indicator = el.shadowRoot?.querySelector('nve-level-indicator');
     expect(indicator?.getAttribute('label')).toBe('Snøskred kan bli store nok til å begrave en person');
     el.shadowRoot?.querySelector('nve-button')?.click();
     await el.updateComplete;
@@ -50,7 +50,7 @@ describe('nve-avalanche-problem-risk-indicator', () => {
         lang="en-GB"
       ></nve-avalanche-problem-risk-indicator>`
     );
-    const indicator = el.shadowRoot?.querySelector('nve-segmented-level-indicator');
+    const indicator = el.shadowRoot?.querySelector('nve-level-indicator');
     expect(indicator?.getAttribute('label')).toBe('Avalanches can be large enough to bury a person');
     el.shadowRoot?.querySelector('nve-button')?.click();
     await el.updateComplete;
@@ -67,7 +67,7 @@ describe('nve-avalanche-problem-risk-indicator', () => {
         destructiveSizeId="4"
       ></nve-avalanche-problem-risk-indicator>`
     );
-    const indicators = el.shadowRoot?.querySelectorAll('nve-segmented-level-indicator');
+    const indicators = el.shadowRoot?.querySelectorAll('nve-level-indicator');
     expect(indicators?.length).toBe(3);
     expect(indicators?.[0].getAttribute('value')).toBe('4');
     expect(indicators?.[0].getAttribute('scale')).toBe('4');
@@ -81,7 +81,7 @@ describe('nve-avalanche-problem-risk-indicator', () => {
     const el = await fixture<NveAvalancheProblemRiskIndicator>(
       html`<nve-avalanche-problem-risk-indicator destructiveSizeId="99"></nve-avalanche-problem-risk-indicator>`
     );
-    expect(el.shadowRoot?.querySelector('nve-segmented-level-indicator')).toBeNull();
+    expect(el.shadowRoot?.querySelector('nve-level-indicator')).toBeNull();
     expect(el.shadowRoot?.querySelector('nve-button')).toBeNull();
   });
 
@@ -89,7 +89,7 @@ describe('nve-avalanche-problem-risk-indicator', () => {
     const el = await fixture<NveAvalancheProblemRiskIndicator>(
       html`<nve-avalanche-problem-risk-indicator></nve-avalanche-problem-risk-indicator>`
     );
-    expect(el.shadowRoot?.querySelectorAll('nve-segmented-level-indicator').length).toBe(0);
+    expect(el.shadowRoot?.querySelectorAll('nve-level-indicator').length).toBe(0);
     expect(el.shadowRoot?.querySelector('nve-button')).toBeNull();
   });
 

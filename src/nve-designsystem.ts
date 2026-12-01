@@ -31,6 +31,7 @@ export { default as NveHeading } from './components/nve-heading/nve-heading.comp
 export { default as NveIcon } from './components/nve-icon/nve-icon.component';
 export { default as NveInput } from './components/nve-input/nve-input.component';
 export { default as NveLabel } from './components/nve-label/nve-label.component';
+export { default as NveLevelIndicator } from './components/nve-level-indicator/nve-level-indicator.component';
 export { default as NveLinkCard } from './components/nve-link-card/nve-link-card.component';
 export { default as NveMenu } from './components/nve-menu/nve-menu.component';
 export { default as NveMenuItem } from './components/nve-menu-item/nve-menu-item.component';
@@ -44,7 +45,6 @@ export { default as NveRadioGroup } from './components/nve-radio-group/nve-radio
 export { default as NveRelativeTime } from './components/nve-relative-time/nve-relative-time.component';
 export { default as NveSegment } from './components/nve-segment/nve-segment.component';
 export { default as NveSegmentGroup } from './components/nve-segment-group/nve-segment-group.component';
-export { default as NveSegmentedLevelIndicator } from './components/nve-segmented-level-indicator/nve-segmented-level-indicator.component';
 export { default as NveSkeleton } from './components/nve-skeleton/nve-skeleton.component';
 export { default as NveSpinner } from './components/nve-spinner/nve-spinner.component';
 export { default as NveStack } from './components/layouts/nve-stack/nve-stack.component';

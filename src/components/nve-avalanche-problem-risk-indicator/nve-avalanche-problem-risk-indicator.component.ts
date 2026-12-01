@@ -6,7 +6,7 @@ import styles from './nve-avalanche-problem-risk-indicator.styles';
 import texts from './texts.json';
 import '../nve-button/nve-button.component';
 import '../nve-icon/nve-icon.component';
-import '../nve-segmented-level-indicator/nve-segmented-level-indicator.component';
+import '../nve-level-indicator/nve-level-indicator.component';
 
 type Language = 'no' | 'en';
 
@@ -75,13 +75,13 @@ export default class NveAvalancheProblemRiskIndicator extends LitElement impleme
     }
     return html`<div class="indicator">
       <div class="indicator__row">
-        <nve-segmented-level-indicator
+        <nve-level-indicator
           value=${indicator?.level ?? 0}
           scale=${scale}
           lang=${this.language}
           label=${indicator?.label[this.language] ?? ''}
           class="indicator__level"
-        ></nve-segmented-level-indicator>
+        ></nve-level-indicator>
         ${action}
       </div>
       ${this.expanded && indicator ? html`<p class="description">${indicator.description[this.language]}</p>` : nothing}

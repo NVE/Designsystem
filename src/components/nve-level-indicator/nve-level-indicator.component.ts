@@ -1,7 +1,7 @@
 import { LitElement, html, nothing } from 'lit';
 import { customElement, property } from 'lit/decorators.js';
 import { INveComponent } from '@interfaces/NveComponent.interface';
-import styles from './nve-segmented-level-indicator.styles';
+import styles from './nve-level-indicator.styles';
 import { classMap } from 'lit/directives/class-map.js';
 import { ifDefined } from 'lit/directives/if-defined.js';
 
@@ -17,8 +17,8 @@ const DEFAULT_SCALE = 5;
  * @csspart label Teksten under segmentene
  * @cssproperty --segment-fill-color Fargen som brukes for fylte segmenter
  */
-@customElement('nve-segmented-level-indicator')
-export default class NveSegmentedLevelIndicator extends LitElement implements INveComponent {
+@customElement('nve-level-indicator')
+export default class NveLevelIndicator extends LitElement implements INveComponent {
   /** Bruk denne til å identifisere komponenten i tester */
   @property({ type: String, reflect: true }) testId: string | undefined = undefined;
 
@@ -83,6 +83,6 @@ export default class NveSegmentedLevelIndicator extends LitElement implements IN
 
 declare global {
   interface HTMLElementTagNameMap {
-    'nve-segmented-level-indicator': NveSegmentedLevelIndicator;
+    'nve-level-indicator': NveLevelIndicator;
   }
 }
