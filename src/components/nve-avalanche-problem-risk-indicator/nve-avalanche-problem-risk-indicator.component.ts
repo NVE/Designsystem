@@ -41,7 +41,7 @@ export default class NveAvalancheProblemRiskIndicator extends LitElement impleme
   @property({ type: String }) destructiveSizeId: string = '';
 
   /** Språk for tekstene. Blir satt til engelsk om lang starter på 'en'. Standard er norsk. */
-  @property({ type: String }) lang: string = 'no';
+  @property({ type: String, reflect: true }) lang: string = 'no';
 
   /** Om beskrivelsen til hver indikator skal vises eller ikke. */
   @property({ type: Boolean }) expanded: boolean = false;
@@ -49,7 +49,7 @@ export default class NveAvalancheProblemRiskIndicator extends LitElement impleme
   static styles = [styles];
 
   private get language(): Language {
-    return this.lang.toLowerCase().startsWith('en') ? 'en' : 'no';
+    return this.lang?.toLowerCase().startsWith('en') ? 'en' : 'no';
   }
 
   private getExpandOrCollapseLabel() {
