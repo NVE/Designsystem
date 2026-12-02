@@ -6,11 +6,20 @@ import ThemeSelect from './theme/components/ThemeSelect.vue';
 // Henter navn på alle filene i 'components' mappe
 const componentFiles = fs.readdirSync(path.resolve(__dirname, '../components'));
 
+const varsomComponents = [
+  'nve-aspect-rose',
+  'nve-avalanche-problem-risk-indicator',
+  'nve-exposed-height',
+  'nve-warning-level',
+];
+
 // Generer sidebar komponenter lenker
-const componentsLinks = componentFiles.map((file) => {
+const componentLinks = componentFiles.map((file) => {
   const name = path.basename(file, path.extname(file));
   return { text: name, link: `/components/${name}` };
 });
+const genericComponentsLinks = componentLinks.filter(({ text }) => !varsomComponents.includes(text));
+const varsomComponentsLinks = componentLinks.filter(({ text }) => varsomComponents.includes(text));
 
 // Henter navn på alle filene i 'layout' mappe
 const layoutFiles = fs.readdirSync(path.resolve(__dirname, '../layout'));
@@ -44,6 +53,7 @@ export default defineConfig({
       { text: 'Introduksjon', link: '/introduction/home' },
       { text: 'Komponenter', link: `/components/Komponentoversikt.html` },
       { text: 'Layout', link: '/layout/layout-oversikt' },
+      { text: 'Varsom', link: '/varsom/varsom-oversikt' },
       { component: 'ThemeSelect' },
     ],
     outlineTitle: 'På denne sida',
@@ -94,10 +104,14 @@ export default defineConfig({
           { text: 'Validering', link: '/patterns/validering' },
         ],
       },
-      { text: 'Komponenter', items: componentsLinks },
+      { text: 'Komponenter', items: genericComponentsLinks },
       {
         text: 'Layout',
         items: [{ text: 'Layout-komponenter', link: '/layout/layout-oversikt' }, ...layoutLinks],
+      },
+      {
+        text: 'Varsom',
+        items: [{ text: 'Varsom-komponenter', link: '/varsom/varsom-oversikt' }, ...varsomComponentsLinks],
       },
     ],
     socialLinks: [
