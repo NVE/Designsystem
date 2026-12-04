@@ -92,6 +92,33 @@ describe('nve-aspect-rose', () => {
     expect(labels).toContain('W');
   });
 
+  it('updates direction labels and title when the language changes', async () => {
+    const el = await fixture<NveAspectRose>(html`<nve-aspect-rose></nve-aspect-rose>`);
+    el.lang = 'EN-us';
+    await el.updateComplete;
+
+    expect(Array.from(el.shadowRoot!.querySelectorAll('text'), (text) => text.textContent)).toEqual([
+      'N',
+      'E',
+      'S',
+      'W',
+    ]);
+    expect(el.shadowRoot!.querySelector('svg')!.getAttribute('aria-label')).toBe('Affected aspects');
+    expect(el.shadowRoot!.querySelector('title')!.textContent).toBe('Affected aspects');
+
+    el.label = 'Custom label';
+    el.lang = 'no';
+    await el.updateComplete;
+    expect(Array.from(el.shadowRoot!.querySelectorAll('text'), (text) => text.textContent)).toEqual([
+      'N',
+      'Ø',
+      'S',
+      'V',
+    ]);
+    expect(el.shadowRoot!.querySelector('svg')!.getAttribute('aria-label')).toBe('Custom label');
+    expect(el.shadowRoot!.querySelector('title')!.textContent).toBe('Custom label');
+  });
+
   it('uses custom label as aria-label', async () => {
     const el = await fixture<NveAspectRose>(html`<nve-aspect-rose label="Min tittel"></nve-aspect-rose>`);
     const svg = el.shadowRoot?.querySelector('svg');
