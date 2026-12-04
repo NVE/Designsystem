@@ -10,6 +10,7 @@ const varsomComponents = [
   'nve-aspect-rose',
   'nve-avalanche-problem-risk-indicator',
   'nve-exposed-height',
+  'nve-level-indicator',
   'nve-warning-level',
 ];
 
