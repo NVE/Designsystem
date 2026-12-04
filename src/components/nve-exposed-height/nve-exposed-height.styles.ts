@@ -3,12 +3,22 @@ import { css } from 'lit';
 export default css`
   :host {
     display: inline-block;
-    width: var(--exposed-height-width, 150px);
+    width: fit-content;
+  }
+
+  .exposed-height-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--spacing-fixed-spacing-4x-small, 2px);
+    width: 100%;
   }
 
   .exposed-height {
-    width: 100%;
-    height: auto; /* auto = maintains aspect ratio from intrinsic width/height */
+    display: block;
+    width: var(--exposed-height-width, 84px);
+    height: auto;
+    aspect-ratio: 84 / 66;
   }
 
   .mountain-danger {
@@ -26,12 +36,10 @@ export default css`
   }
 
   .height-label {
-    font-family: 'Source Sans 3', sans-serif;
-    font-weight: var(--font-weight-regular);
-    font-size: 0.67rem;
-  }
-
-  .height-label.centered {
-    text-anchor: middle;
+    white-space: nowrap;
+    font: var(--typography-label-small-light);
+    border-radius: var(--border-radius-small, 4px);
+    background: var(--color-neutrals-background-primary-contrast);
+    padding: var(--spacing-fixed-spacing-4x-small, 2px) var(--spacing-2x-small, 4px);
   }
 `;

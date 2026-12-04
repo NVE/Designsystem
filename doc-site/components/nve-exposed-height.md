@@ -34,8 +34,8 @@ I tillegg må du angi høyde:
 ```html
 <nve-exposed-height variant="1" height1="1000"></nve-exposed-height>
 <nve-exposed-height variant="2" height1="1000"></nve-exposed-height>
-<nve-exposed-height variant="3" height1="800" height2="1200"></nve-exposed-height>
-<nve-exposed-height variant="4" height1="800" height2="1200"></nve-exposed-height>
+<nve-exposed-height variant="3" height1="1200" height2="800"></nve-exposed-height>
+<nve-exposed-height variant="4" height1="1200" height2="800"></nve-exposed-height>
 ```
 
 </CodeExamplePreview>
@@ -64,8 +64,8 @@ Endre bredden med CSS-variabelen `--exposed-height-width`. Standard bredde er 15
 <CodeExamplePreview>
 
 ```html
-<nve-exposed-height variant="1" height1="1000" style="--exposed-height-width: 100px;"></nve-exposed-height>
 <nve-exposed-height variant="1" height1="1000"></nve-exposed-height>
+<nve-exposed-height variant="1" height1="1000" style="--exposed-height-width: 120px;"></nve-exposed-height>
 <nve-exposed-height variant="1" height1="1000" style="--exposed-height-width: 200px;"></nve-exposed-height>
 ```
 
@@ -81,14 +81,14 @@ Sett `lang` til noe som starter på 'en' for å vise aria-label på engelsk. Nor
 en:
 <nve-exposed-height lang="en" variant="1" height1="1000"></nve-exposed-height>
 <nve-exposed-height lang="en" variant="2" height1="1000"></nve-exposed-height>
-<nve-exposed-height lang="en-GB" variant="3" height1="800" height2="1200"></nve-exposed-height>
-<nve-exposed-height lang="en-US" variant="4" height1="800" height2="1200"></nve-exposed-height>
+<nve-exposed-height lang="en-GB" variant="3" height1="1200" height2="800"></nve-exposed-height>
+<nve-exposed-height lang="en-US" variant="4" height1="1200" height2="800"></nve-exposed-height>
 
 no:
 <nve-exposed-height variant="1" height1="1000"></nve-exposed-height>
 <nve-exposed-height variant="2" height1="1000"></nve-exposed-height>
-<nve-exposed-height variant="3" height1="800" height2="1200"></nve-exposed-height>
-<nve-exposed-height variant="4" height1="800" height2="1200"></nve-exposed-height>
+<nve-exposed-height variant="3" height1="1200" height2="800"></nve-exposed-height>
+<nve-exposed-height variant="4" height1="1200" height2="800"></nve-exposed-height>
 ```
 
 </CodeExamplePreview>

@@ -8,18 +8,17 @@ export default css`
   }
 
   text {
-    font-family: 'Source Sans 3', sans-serif;
-    font-weight: var(--font-weight-regular);
-    font-size: 0.67rem;
+    font: var(--typography-label-small);
+    color: var(--color-neutrals-foreground-primary);
   }
 
-  .circle-outline {
-    stroke: var(--aspect-rose-outline-color, #c6c6c5);
+  .outline {
+    stroke: var(--aspect-rose-outline-color, #3c3f44);
   }
   .sector-affected {
-    fill: var(--aspect-rose-affected-color, #d21523);
+    fill: var(--aspect-rose-affected-color, #e50000);
   }
   .sector-unaffected {
-    fill: var(--aspect-rose-unaffected-color, #e3e3e3);
+    fill: var(--aspect-rose-unaffected-color, #e4e5e7);
   }
 `;
