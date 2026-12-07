@@ -13,6 +13,12 @@ interface MountainPaths {
   middleClass?: string;
 }
 
+const singleBoundaryY = 37.5;
+const upperBoundaryY = 24.5;
+const lowerBoundaryY = 44.5;
+const arrowHeight = 16;
+const arrowCenterX = 5.96;
+
 const labels = {
   no: {
     unit: 'moh',
@@ -128,26 +134,23 @@ export default class NveExposedHeight extends LitElement implements INveComponen
 
   /** Lager SVG-elementer for piler til høyre for trekanten */
   private renderArrows() {
-    const centerY = 33.75;
     const arrowX = 72;
+    const scale = this.variant === 4 ? 9 / arrowHeight : 1;
 
     // Posisjon og rotasjon for pilene. Hver variant har sin egen konfigurasjon.
-    const singleArrowY = centerY - 8;
-    const topArrowY = centerY - 19;
-    const bottomArrowY = centerY + 3;
     const config = {
-      1: { arrows: [{ y: singleArrowY, rotation: 0 }] },
-      2: { arrows: [{ y: singleArrowY, rotation: 180 }] },
+      1: { arrows: [{ y: singleBoundaryY - arrowHeight, rotation: 0 }] },
+      2: { arrows: [{ y: singleBoundaryY, rotation: 180 }] },
       3: {
         arrows: [
-          { y: topArrowY, rotation: 0 },
-          { y: bottomArrowY, rotation: 180 },
+          { y: upperBoundaryY - arrowHeight, rotation: 0 },
+          { y: lowerBoundaryY, rotation: 180 },
         ],
       },
       4: {
         arrows: [
-          { y: topArrowY, rotation: 180 },
-          { y: bottomArrowY, rotation: 0 },
+          { y: upperBoundaryY, rotation: 180 },
+          { y: lowerBoundaryY - arrowHeight * scale, rotation: 0 },
         ],
       },
     };
@@ -155,15 +158,17 @@ export default class NveExposedHeight extends LitElement implements INveComponen
     const { arrows } = config[this.variant];
 
     return svg`
-      ${arrows.map((arrow) => this.renderArrow(arrowX, arrow.y, arrow.rotation))}
+      ${arrows.map((arrow) => this.renderArrow(arrowX, arrow.y, arrow.rotation, scale))}
     `;
   }
 
   /** Lager SVG-element for pil. Hvis rotation er angitt, snus pila på hodet */
-  private renderArrow(x: number, y: number, rotation: number) {
-    const rotate = rotation !== 0 ? ' rotate(180 5.96 8)' : '';
+  private renderArrow(x: number, y: number, rotation: number, scale: number) {
+    const rotate = rotation !== 0 ? ` rotate(180 ${arrowCenterX} ${arrowHeight / 2})` : '';
+    const resize = scale !== 1 ? ` scale(${scale})` : '';
+    const centeredX = x + arrowCenterX * (1 - scale);
     return svg`
-    <g transform="translate(${x}, ${y})${rotate}">
+    <g transform="translate(${centeredX}, ${y})${resize}${rotate}">
       <path d="${this.createArrowPath()}" class="arrow" />
     </g>
   `;
@@ -198,12 +203,13 @@ export default class NveExposedHeight extends LitElement implements INveComponen
   /** Tegn komponenten */
   render() {
     const paths = this.createMountainPath(this.variant);
-
-    const showSecondLabel = (this.variant === 3 || this.variant === 4) && this.height2;
+    const hasTwoHeights = this.variant === 3 || this.variant === 4;
+    const topHeight = hasTwoHeights ? this.maxHeight : this.height1;
+    const bottomHeight = hasTwoHeights ? this.minHeight : 0;
 
     return html`
       <div class="exposed-height-container">
-        ${this.height1 ? html`<span class="height-label">${this.height1} ${this.labels.unit}</span>` : ''}
+        ${topHeight ? html`<span class="height-label">${topHeight} ${this.labels.unit}</span>` : ''}
         <svg
           class="exposed-height"
           viewBox="0 5 84 58"
@@ -221,14 +227,14 @@ export default class NveExposedHeight extends LitElement implements INveComponen
             stroke="#3C3F44"
           />
           ${this.variant === 1 || this.variant === 2
-            ? svg`<line x1="16" y1="37.5" x2="68" y2="37.5" stroke-linejoin="round" stroke="#3C3F44" />`
+            ? svg`<line x1="16" y1="${singleBoundaryY}" x2="68" y2="${singleBoundaryY}" stroke-linejoin="round" stroke="#3C3F44" />`
             : svg`
-                <line x1="16" y1="24.5" x2="68" y2="24.5" stroke-linejoin="round" stroke="#3C3F44" />
-                <line x1="16" y1="44.5" x2="68" y2="44.5" stroke-linejoin="round" stroke="#3C3F44" />
+                <line x1="16" y1="${upperBoundaryY}" x2="68" y2="${upperBoundaryY}" stroke-linejoin="round" stroke="#3C3F44" />
+                <line x1="16" y1="${lowerBoundaryY}" x2="68" y2="${lowerBoundaryY}" stroke-linejoin="round" stroke="#3C3F44" />
               `}
           ${this.renderArrows()}
         </svg>
-        ${showSecondLabel ? html`<span class="height-label">${this.height2} ${this.labels.unit}</span>` : ''}
+        ${bottomHeight ? html`<span class="height-label">${bottomHeight} ${this.labels.unit}</span>` : ''}
       </div>
     `;
   }

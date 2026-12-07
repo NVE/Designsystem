@@ -9,7 +9,7 @@ export default css`
 
   text {
     font: var(--typography-label-small);
-    color: var(--color-neutrals-foreground-primary);
+    fill: var(--color-neutrals-foreground-primary);
   }
 
   .outline {
