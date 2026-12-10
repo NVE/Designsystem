@@ -66,7 +66,7 @@
   },
   {
     "category": "triggerSensitivity",
-    "id": "1",
+    "id": "10",
     "level": 1,
     "label": {
       "no": "Svært vanskelig å løse ut snøskred",
@@ -79,7 +79,7 @@
   },
   {
     "category": "triggerSensitivity",
-    "id": "2",
+    "id": "20",
     "level": 2,
     "label": {
       "no": "Mulig å løse ut snøskred",
@@ -92,7 +92,7 @@
   },
   {
     "category": "triggerSensitivity",
-    "id": "3",
+    "id": "30",
     "level": 3,
     "label": {
       "no": "Lett å løse ut snøskred",
@@ -105,7 +105,7 @@
   },
   {
     "category": "triggerSensitivity",
-    "id": "4",
+    "id": "40",
     "level": 4,
     "label": {
       "no": "Svært lett å løse ut snøskred",
@@ -118,7 +118,7 @@
   },
   {
     "category": "triggerSensitivity",
-    "id": "5",
+    "id": "45",
     "level": 4,
     "label": {
       "no": "Snøskred kan løsne av seg selv",

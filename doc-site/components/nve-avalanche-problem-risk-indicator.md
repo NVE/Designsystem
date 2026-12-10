@@ -7,7 +7,7 @@ outline: [2, 3]
 
 ```html
 <nve-avalanche-problem-risk-indicator
-  triggerSensitivityId="3"
+  triggerSensitivityId="30"
   propagationId="2"
   destructiveSizeId="3"
 ></nve-avalanche-problem-risk-indicator>
@@ -33,7 +33,7 @@ Slik ser det ut når du bare viser en enkelt indikator:
 ### Utløsbarhet
 
 `triggerSensitivityId` angir hvor lett det er å løse ut skred.
-Legg merke til at `triggerSensitivityId` 4 og 5 har samme nivå (4) på skalaen.
+Legg merke til at `triggerSensitivityId` 40 og 45 har samme nivå (4) på skalaen.
 Her er alle varianter:
 
 <CodeExamplePreview containerGridTemplateColumns="repeat(2, auto)">
@@ -41,38 +41,38 @@ Her er alle varianter:
 ```html
 <div>Norsk</div>
 <div>Engelsk</div>
-<nve-avalanche-problem-risk-indicator expanded triggerSensitivityId="1"></nve-avalanche-problem-risk-indicator>
+<nve-avalanche-problem-risk-indicator expanded triggerSensitivityId="10"></nve-avalanche-problem-risk-indicator>
 <nve-avalanche-problem-risk-indicator
   expanded
-  triggerSensitivityId="1"
+  triggerSensitivityId="10"
   lang="en"
 ></nve-avalanche-problem-risk-indicator>
 
-<nve-avalanche-problem-risk-indicator expanded triggerSensitivityId="2"></nve-avalanche-problem-risk-indicator>
+<nve-avalanche-problem-risk-indicator expanded triggerSensitivityId="20"></nve-avalanche-problem-risk-indicator>
 <nve-avalanche-problem-risk-indicator
   expanded
-  triggerSensitivityId="2"
+  triggerSensitivityId="20"
   lang="en"
 ></nve-avalanche-problem-risk-indicator>
 
-<nve-avalanche-problem-risk-indicator expanded triggerSensitivityId="3"></nve-avalanche-problem-risk-indicator>
+<nve-avalanche-problem-risk-indicator expanded triggerSensitivityId="30"></nve-avalanche-problem-risk-indicator>
 <nve-avalanche-problem-risk-indicator
   expanded
-  triggerSensitivityId="3"
+  triggerSensitivityId="30"
   lang="en"
 ></nve-avalanche-problem-risk-indicator>
 
-<nve-avalanche-problem-risk-indicator expanded triggerSensitivityId="4"></nve-avalanche-problem-risk-indicator>
+<nve-avalanche-problem-risk-indicator expanded triggerSensitivityId="40"></nve-avalanche-problem-risk-indicator>
 <nve-avalanche-problem-risk-indicator
   expanded
-  triggerSensitivityId="4"
+  triggerSensitivityId="40"
   lang="en"
 ></nve-avalanche-problem-risk-indicator>
 
-<nve-avalanche-problem-risk-indicator expanded triggerSensitivityId="5"></nve-avalanche-problem-risk-indicator>
+<nve-avalanche-problem-risk-indicator expanded triggerSensitivityId="45"></nve-avalanche-problem-risk-indicator>
 <nve-avalanche-problem-risk-indicator
   expanded
-  triggerSensitivityId="5"
+  triggerSensitivityId="45"
   lang="en"
 ></nve-avalanche-problem-risk-indicator>
 ```
@@ -154,7 +154,7 @@ Sett `expanded` til "true" for å vise beskrivelsen med en gang.
 ```html
 <nve-avalanche-problem-risk-indicator
   expanded
-  triggerSensitivityId="3"
+  triggerSensitivityId="30"
   propagationId="2"
   destructiveSizeId="3"
 ></nve-avalanche-problem-risk-indicator>
@@ -171,7 +171,7 @@ Sett `lang` til noe som starter med "en" for å vise engelske tekster. Så både
 ```html
 <nve-avalanche-problem-risk-indicator
   lang="en"
-  triggerSensitivityId="3"
+  triggerSensitivityId="30"
   propagationId="2"
   destructiveSizeId="3"
 ></nve-avalanche-problem-risk-indicator>
@@ -184,7 +184,7 @@ Sett `lang` til noe som starter med "en" for å vise engelske tekster. Så både
 ```html
 <nve-avalanche-problem-risk-indicator
   lang="en-GB"
-  triggerSensitivityId="1"
+  triggerSensitivityId="10"
   propagationId="1"
   destructiveSizeId="1"
 ></nve-avalanche-problem-risk-indicator>
