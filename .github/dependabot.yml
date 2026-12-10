@@ -21,6 +21,12 @@ updates:
           - '*'
       version-updates:
         applies-to: version-updates
+        dependency-type: production
+        patterns:
+          - '*'
+      version-updates-dev:
+        applies-to: version-updates
+        dependency-type: development
         patterns:
           - '*'
 
