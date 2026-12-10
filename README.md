@@ -76,6 +76,8 @@ Applikasjonen er selve brukerveiledningen for komponentbiblioteket, så her ligg
 
 [CHANGELOG.md](CHANGELOG.md) genereres automatisk basert på commit-meldingene dine og vises i [versjons-notatene](https://github.com/NVE/Designsystem/releases) på GitHub.
 
+**Det er første commit i PR som brukes til å generere versjonsloggen, så meldingen i første commit må følge reglene for `semantic-release`.**
+
 ### Betingelser for Semantic Release
 
 Merk at `semantic-release` stiller visse betingelser før oppdatering av versjonsloggen. For at en endring skal registreres i versjonsloggen, må følgende krav være oppfylt:
