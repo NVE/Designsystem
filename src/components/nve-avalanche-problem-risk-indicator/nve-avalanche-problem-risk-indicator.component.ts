@@ -31,13 +31,13 @@ const riskIndicators = texts as RiskLevel[];
 export default class NveAvalancheProblemRiskIndicator extends LitElement implements INveComponent {
   @property({ type: String }) testId: string | undefined = undefined;
 
-  /** Id for hvor lett det er å løse ut skred. */
+  /** Id for hvor lett det er å løse ut skred. Heter avalTriggerSensitivityId i Varslings-API'et */
   @property({ type: String }) triggerSensitivityId: string = '';
 
-  /** Id for utbredelse av skredproblemet. */
+  /** Id for utbredelse av skredproblemet. Heter avalPropagationId i Varslings-API'et*/
   @property({ type: String }) propagationId: string = '';
 
-  /** Id for forventet størrelse på skred. */
+  /** Id for forventet størrelse på skred. Heter destructiveSizeExtId i Varslings-API'et*/
   @property({ type: String }) destructiveSizeId: string = '';
 
   /** Språk for tekstene. Blir satt til engelsk om lang starter på 'en'. Standard er norsk. */
