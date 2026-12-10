@@ -107,7 +107,7 @@ export default defineConfig({
       },
       { text: 'Komponenter', items: genericComponentsLinks },
         {
-        text: 'Varsom komponenter',
+        text: 'Varsom-komponenter',
         items: [{ text: 'Komponentoversikt', link: '/varsom/varsom-oversikt' }, ...varsomComponentsLinks],
       },
       {
