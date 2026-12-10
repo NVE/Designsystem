@@ -52,8 +52,8 @@ export default defineConfig({
     },
     nav: [
       { text: 'Introduksjon', link: '/introduction/home' },
-      { text: 'Komponenter', link: `/components/Komponentoversikt.html` },
-      { text: 'Varsom', link: '/varsom/varsom-oversikt' },
+           { text: 'Komponenter', link: `/components/Komponentoversikt` },
+      { text: 'Varsomkomponenter', link: '/varsom/varsom-oversikt' },
       { text: 'Layout', link: '/layout/layout-oversikt' },
       { component: 'ThemeSelect' },
     ],
@@ -106,13 +106,13 @@ export default defineConfig({
         ],
       },
       { text: 'Komponenter', items: genericComponentsLinks },
+        {
+        text: 'Varsom-komponenter',
+        items: [{ text: 'Komponentoversikt', link: '/varsom/varsom-oversikt' }, ...varsomComponentsLinks],
+      },
       {
         text: 'Layout',
         items: [{ text: 'Layout-komponenter', link: '/layout/layout-oversikt' }, ...layoutLinks],
-      },
-      {
-        text: 'Varsom',
-        items: [{ text: 'Varsom-komponenter', link: '/varsom/varsom-oversikt' }, ...varsomComponentsLinks],
       },
     ],
     socialLinks: [
