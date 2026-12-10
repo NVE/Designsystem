@@ -20,22 +20,19 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Install commitlint
-        working-directory: ${{ runner.temp }}
-        run: |
-          npm init -y >/dev/null
-          npm install @commitlint/cli @commitlint/config-conventional
-          cat > commitlint.config.cjs <<'EOF'
-          module.exports = {
-            extends: ['@commitlint/config-conventional'],
-            rules: { 'header-max-length': [0] }
-          };
-          EOF
+      - uses: pnpm/action-setup@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24.x'
+          cache: 'pnpm'
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile --ignore-scripts
 
       - name: Lint commit messages
         run: >
-          ${{ runner.temp }}/node_modules/.bin/commitlint
-          --config ${{ runner.temp }}/commitlint.config.cjs
+          pnpm exec commitlint
           --from ${{ github.event.pull_request.base.sha }}
           --to ${{ github.event.pull_request.head.sha }}
           --verbose
