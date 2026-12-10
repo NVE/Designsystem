@@ -180,7 +180,7 @@ For mer informasjon om standarden, kan du lese mer på [Conventional Commits.](h
 
 #### PR-sjekk før merging til main
 
-Tittelen på PR-en må oppfylle **Conventional Commits**-standarden. Dette blir automatisk validert som en del av en PR-sjekk.
+Tittelen på PR-en og alle commit-meldingene i PR-en må oppfylle **Conventional Commits**-standarden. Dette blir automatisk validert som en del av PR-sjekkene.
 
 #### Verktøy for å følge standarden
 

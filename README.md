@@ -85,10 +85,17 @@ Merk at `semantic-release` stiller visse betingelser før oppdatering av versjon
   - `feat`: Legger til en ny funksjonalitet
   - `fix`: Retter en feil
   - `perf`: Forbedrer ytelsen
-- Endringen må ha skjedd i en av følgende mapper:
+  - `chore(deps)`: Oppdaterer avhengigheter som er med i den publiserte pakken (patch-versjon)
+- Endringen må ha skjedd i en av følgende filer/mapper:
   - `src/**`
   - `build/**`
   - `public/css/**`
+  - `package.json`
+  - `pnpm-lock.yaml`
+
+Oppdatering av dev-avhengigheter skal ikke gi ny versjon. Bruk derfor `chore(deps-dev)` (eller vanlig `chore`) når kun `devDependencies` endres, og `chore(deps)` når `dependencies` endres. Dependabot setter riktig scope automatisk. Det samme gjelder når du oppdaterer manuelt.
+
+Alle commits i en PR må følge Conventional Commits. Dette valideres av PR-sjekkene.
 
 ## Automatiske oppdateringer med Dependabot
 
