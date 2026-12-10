@@ -15,7 +15,10 @@ const components = computed(() => {
 
 	const section = sidebar.find((item) => item.text === 'Komponenter');
 	return (section?.items ?? [])
-		.filter((item) => item.link?.startsWith('/components/nve-'))
+		.filter((item) =>
+			item.link?.startsWith('/components/nve-') &&
+			!['/components/nve-dialog', '/components/nve-option', '/components/nve-select'].includes(item.link)
+		)
 		.slice()
 		.sort((first, second) => first.text.localeCompare(second.text, 'nb'));
 });
