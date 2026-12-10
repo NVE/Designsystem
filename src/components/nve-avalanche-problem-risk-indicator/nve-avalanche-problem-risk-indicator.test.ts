@@ -62,7 +62,7 @@ describe('nve-avalanche-problem-risk-indicator', () => {
   it('renders one segmented indicator per id with the level of that id and the correct scale', async () => {
     const el = await fixture<NveAvalancheProblemRiskIndicator>(
       html`<nve-avalanche-problem-risk-indicator
-        triggerSensitivityId="5"
+        triggerSensitivityId="45"
         propagationId="2"
         destructiveSizeId="4"
       ></nve-avalanche-problem-risk-indicator>`
