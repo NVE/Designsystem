@@ -128,8 +128,8 @@ export default css`
 
   /* Størrelser */
   .button--small {
-    padding: 0 var(--spacing-x-small);
-    height: calc(var(--spacing-2x-small) * 2 + var(--_img-small-size));
+    padding-inline: var(--spacing-x-small);
+    height: var(--sizing-interactive-small);
     font: var(--typography-label-x-small);
     line-height: 1em;
     ::slotted(nve-icon) {
@@ -142,8 +142,8 @@ export default css`
   }
 
   .button--medium {
-    padding: 0 var(--spacing-medium);
-    height: calc(var(--spacing-x-small) * 2 + var(--_img-large-size));
+    padding-inline: var(--spacing-medium);
+    height: var(--sizing-interactive-medium);
     font: var(--typography-label-small);
     line-height: 1em;
     ::slotted(nve-icon) {
@@ -156,8 +156,8 @@ export default css`
   }
 
   .button--large {
-    padding: var(--spacing-none) var(--spacing-large);
-    height: calc(var(--spacing-small) * 2 + var(--_img-large-size));
+    padding-inline: var(--spacing-medium);
+    height: var(--sizing-interactive-large);
     font: var(--typography-label-medium);
     ::slotted(nve-icon) {
       --icon-size: var(--_img-large-size);

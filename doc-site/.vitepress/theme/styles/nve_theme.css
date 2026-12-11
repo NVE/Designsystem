@@ -17,6 +17,7 @@
   --color-shades-brand-050: #ff8083;
   --color-shades-accent-100: #ff999b;
   --color-shades-accent-200: #ff7075;
+  --color-shades-accent-250: #ff525d;
   --color-shades-accent-300: #ff4754;
   --color-shades-accent-400: #ee2b41;
   --color-shades-accent-500: #c6102e;
@@ -276,17 +277,21 @@
   --color-brand-foreground-secondary: var(--color-shades-accent-700);
   --color-brand-foreground-primary-on-bg: var(--color-shades-brand-000);
   --color-brand-foreground-secondary-on-bg: var(--color-shades-brand-999);
-  --color-brand-foreground-tertiary-on-bg: var(--color-shades-accent-400);
+  --color-brand-foreground-tertiary-on-bg: var(--color-shades-accent-250);
   --color-brand-border-primary: var(--color-shades-brand-500);
   --color-brand-border-secondary: var(--color-shades-brand-600);
   --color-brand-border-tertiary: var(--color-shades-brand-700);
-  --color-brand-border-emphasized: var(--color-shades-accent-400);
+  --color-brand-border-emphasized: var(--color-shades-accent-300);
   --color-neutrals-background-canvas: var(--color-shades-grey-050);
   --color-neutrals-background-primary: var(--color-shades-grey-000);
   --color-neutrals-background-primary-contrast: var(--color-shades-grey-100);
   --color-neutrals-background-secondary: var(--color-shades-grey-150);
-  --color-neutrals-background-secondary-dim: var(--color-shades-grey-850);
-  --color-neutrals-background-tertiary-dim: var(--color-shades-grey-800);
+  --color-neutrals-background-secondary-dim: var(
+    --color-shades-grey-850
+  ); /** Denne fargen skal KUN brukes i veldig spesielle tilfeller. Brukes hovedsaklig til å fremheve viktige ting. */
+  --color-neutrals-background-tertiary-dim: var(
+    --color-shades-grey-800
+  ); /** Denne fargen skal KUN brukes i veldig spesielle tilfeller. Brukes hovedsaklig til å fremheve viktige ting. */
   --color-neutrals-background-modal-overlay: var(--color-shades-grey-999-040); /** transparent */
   --color-neutrals-foreground-primary: var(--color-shades-grey-999);
   --color-neutrals-foreground-secondary: var(--color-shades-functional-neutralgrey-800);
@@ -689,7 +694,8 @@
   --spacing-content-margin-top: var(--spacing-40x);
   --spacing-content-margin-bottom: var(--spacing-88x);
   --spacing-content-margin-left-right: var(--spacing-48x);
-  --spacing-fixed-spacing-3x-small: var(--dimension-05x);
+  --spacing-fixed-spacing-4x-small: var(--dimension-05x);
+  --spacing-fixed-spacing-3x-small: var(--dimension-1x);
   --spacing-fixed-spacing-2x-small: var(--dimension-1-5x);
   --spacing-fixed-spacing-x-small: var(--dimension-2x);
   --spacing-fixed-spacing-small: var(--dimension-2-5x);
@@ -707,27 +713,32 @@
   --sizing-2x-large: var(--dimension-24x);
   --sizing-device-page-min-width: var(--sizing-1024x);
   --sizing-device-page-max-width: var(--sizing-1599x);
-  --sizing-device-content-max-width-x-large: var(--sizing-2560x);
-  --sizing-device-content-max-width-large: var(--sizing-1800x);
-  --sizing-device-content-max-width-medium: var(--sizing-1200x);
-  --sizing-device-content-max-width-small: var(--sizing-572x);
   --sizing-device-content-max-width-x-small: var(--sizing-232x);
+  --sizing-device-content-max-width-small: var(--sizing-572x);
+  --sizing-device-content-max-width-medium: var(--sizing-1200x);
+  --sizing-device-content-max-width-large: var(--sizing-1800x);
+  --sizing-device-content-max-width-x-large: var(--sizing-2560x);
   --sizing-brand-logo-medium: var(--sizing-84x);
+  --sizing-card-link-card-height-x-large-min-height: var(--sizing-212x);
+  --sizing-card-link-card-height-x-large-max-height: var(--sizing-246x);
   --sizing-brand-illustration-medium: var(--sizing-40x);
   --sizing-image-x-small: var(--sizing-84x);
   --sizing-image-small: var(--sizing-144x);
   --sizing-image-medium: var(--sizing-500x);
   --sizing-image-large: var(--sizing-580x);
-  --sizing-card-link-card-height-x-large-min-height: var(--sizing-212x);
-  --sizing-card-link-card-height-x-large-max-height: var(--sizing-246x);
-  --sizing-icon-3x-large: var(--sizing-70x);
-  --sizing-icon-2x-large: var(--sizing-56x);
-  --sizing-icon-x-large: var(--sizing-48x);
-  --sizing-icon-large: var(--sizing-40x);
-  --sizing-icon-medium: var(--sizing-32x);
-  --sizing-icon-small: var(--sizing-24x);
-  --sizing-icon-x-small: var(--sizing-20x);
   --sizing-icon-2x-small: var(--sizing-18x);
+  --sizing-icon-x-small: var(--sizing-20x);
+  --sizing-icon-small: var(--sizing-24x);
+  --sizing-icon-medium: var(--sizing-32x);
+  --sizing-icon-large: var(--sizing-40x);
+  --sizing-icon-x-large: var(--sizing-48x);
+  --sizing-icon-2x-large: var(--sizing-56x);
+  --sizing-icon-3x-large: var(--sizing-70x);
+  --sizing-interactive-x-small: var(--sizing-24x); /** Brukes på height på alle interaktive elementer */
+  --sizing-interactive-small: var(--sizing-32x); /** Brukes på height på alle interaktive elementer */
+  --sizing-interactive-medium: var(--sizing-40x); /** Brukes på height på alle interaktive elementer */
+  --sizing-interactive-large: var(--sizing-48x); /** Brukes på height på alle interaktive elementer */
+  --sizing-interactive-x-large: var(--sizing-56x); /** Brukes på height på alle interaktive elementer */
   --sizing-fixed-sizing-2x-small: var(--dimension-4x);
   --sizing-fixed-sizing-x-small: var(--dimension-5x);
   --sizing-fixed-sizing-small: var(--dimension-6x);
@@ -846,6 +857,7 @@
   --color-shades-brand-050: #ff8083;
   --color-shades-accent-100: #ff999b;
   --color-shades-accent-200: #ff7075;
+  --color-shades-accent-250: #ff525d;
   --color-shades-accent-300: #ff4754;
   --color-shades-accent-400: #ee2b41;
   --color-shades-accent-500: #c6102e;
@@ -1105,17 +1117,21 @@
   --color-brand-foreground-secondary: var(--color-shades-accent-300);
   --color-brand-foreground-primary-on-bg: var(--color-shades-brand-000);
   --color-brand-foreground-secondary-on-bg: var(--color-shades-brand-999);
-  --color-brand-foreground-tertiary-on-bg: var(--color-shades-accent-400);
+  --color-brand-foreground-tertiary-on-bg: var(--color-shades-accent-250);
   --color-brand-border-primary: var(--color-shades-brand-100);
   --color-brand-border-secondary: var(--color-shades-brand-200);
   --color-brand-border-tertiary: var(--color-shades-brand-300);
-  --color-brand-border-emphasized: var(--color-shades-accent-400);
+  --color-brand-border-emphasized: var(--color-shades-accent-300);
   --color-neutrals-background-canvas: var(--color-shades-grey-950);
   --color-neutrals-background-primary: var(--color-shades-grey-850);
   --color-neutrals-background-primary-contrast: var(--color-shades-grey-800);
   --color-neutrals-background-secondary: var(--color-shades-grey-700);
-  --color-neutrals-background-secondary-dim: var(--color-shades-grey-850);
-  --color-neutrals-background-tertiary-dim: var(--color-shades-grey-800);
+  --color-neutrals-background-secondary-dim: var(
+    --color-shades-grey-850
+  ); /** Denne fargen skal KUN brukes i veldig spesielle tilfeller. Brukes hovedsaklig til å fremheve viktige ting. */
+  --color-neutrals-background-tertiary-dim: var(
+    --color-shades-grey-800
+  ); /** Denne fargen skal KUN brukes i veldig spesielle tilfeller. Brukes hovedsaklig til å fremheve viktige ting. */
   --color-neutrals-background-modal-overlay: var(--color-shades-grey-999-080); /** transparent */
   --color-neutrals-foreground-primary: var(--color-shades-grey-000);
   --color-neutrals-foreground-secondary: var(--color-shades-functional-neutralgrey-200);
@@ -1536,27 +1552,32 @@
     --sizing-2x-large: var(--dimension-24x);
     --sizing-device-page-min-width: var(--sizing-1600x);
     --sizing-device-page-max-width: var(--sizing-9999x);
-    --sizing-device-content-max-width-x-large: var(--sizing-2560x);
-    --sizing-device-content-max-width-large: var(--sizing-1800x);
-    --sizing-device-content-max-width-medium: var(--sizing-1200x);
-    --sizing-device-content-max-width-small: var(--sizing-588x);
     --sizing-device-content-max-width-x-small: var(--sizing-282x);
+    --sizing-device-content-max-width-small: var(--sizing-588x);
+    --sizing-device-content-max-width-medium: var(--sizing-1200x);
+    --sizing-device-content-max-width-large: var(--sizing-1800x);
+    --sizing-device-content-max-width-x-large: var(--sizing-2560x);
+    --sizing-card-link-card-height-x-large-min-height: var(--sizing-212x);
+    --sizing-card-link-card-height-x-large-max-height: var(--sizing-246x);
     --sizing-brand-logo-medium: var(--sizing-88x);
     --sizing-brand-illustration-medium: var(--sizing-40x);
     --sizing-image-x-small: var(--sizing-84x);
     --sizing-image-small: var(--sizing-144x);
     --sizing-image-medium: var(--sizing-612x);
     --sizing-image-large: var(--sizing-740x);
-    --sizing-card-link-card-height-x-large-min-height: var(--sizing-212x);
-    --sizing-card-link-card-height-x-large-max-height: var(--sizing-246x);
-    --sizing-icon-3x-large: var(--sizing-70x);
-    --sizing-icon-2x-large: var(--sizing-56x);
-    --sizing-icon-x-large: var(--sizing-48x);
-    --sizing-icon-large: var(--sizing-40x);
-    --sizing-icon-medium: var(--sizing-32x);
-    --sizing-icon-small: var(--sizing-24x);
-    --sizing-icon-x-small: var(--sizing-20x);
     --sizing-icon-2x-small: var(--sizing-18x);
+    --sizing-icon-x-small: var(--sizing-20x);
+    --sizing-icon-small: var(--sizing-24x);
+    --sizing-icon-medium: var(--sizing-32x);
+    --sizing-icon-large: var(--sizing-40x);
+    --sizing-icon-x-large: var(--sizing-48x);
+    --sizing-icon-2x-large: var(--sizing-56x);
+    --sizing-icon-3x-large: var(--sizing-70x);
+    --sizing-interactive-x-small: var(--sizing-24x); /** Brukes på height på alle interaktive elementer */
+    --sizing-interactive-small: var(--sizing-32x); /** Brukes på height på alle interaktive elementer */
+    --sizing-interactive-medium: var(--sizing-40x); /** Brukes på height på alle interaktive elementer */
+    --sizing-interactive-large: var(--sizing-48x); /** Brukes på height på alle interaktive elementer */
+    --sizing-interactive-x-large: var(--sizing-56x); /** Brukes på height på alle interaktive elementer */
     --font-size-2x-small: var(--dimension-3-5x); /** 14 px */
     --font-size-x-small: var(--dimension-4x); /** 16 px */
     --font-size-small: var(--dimension-4-5x); /** 18 px */
@@ -1770,27 +1791,32 @@
     --sizing-2x-large: var(--dimension-23x);
     --sizing-device-page-min-width: var(--sizing-764x);
     --sizing-device-page-max-width: var(--sizing-1023x);
-    --sizing-device-content-max-width-x-large: var(--sizing-2560x);
-    --sizing-device-content-max-width-large: var(--sizing-1800x);
-    --sizing-device-content-max-width-medium: var(--sizing-800x);
-    --sizing-device-content-max-width-small: var(--sizing-544x);
     --sizing-device-content-max-width-x-small: var(--sizing-216x);
+    --sizing-device-content-max-width-small: var(--sizing-544x);
+    --sizing-device-content-max-width-medium: var(--sizing-800x);
+    --sizing-device-content-max-width-large: var(--sizing-1800x);
+    --sizing-device-content-max-width-x-large: var(--sizing-2560x);
+    --sizing-card-link-card-height-x-large-min-height: var(--sizing-132x);
+    --sizing-card-link-card-height-x-large-max-height: var(--sizing-200x);
     --sizing-brand-logo-medium: var(--sizing-80x);
     --sizing-brand-illustration-medium: var(--sizing-40x);
     --sizing-image-x-small: var(--sizing-64x);
     --sizing-image-small: var(--sizing-120x);
     --sizing-image-medium: var(--sizing-364x);
     --sizing-image-large: var(--sizing-540x);
-    --sizing-card-link-card-height-x-large-min-height: var(--sizing-132x);
-    --sizing-card-link-card-height-x-large-max-height: var(--sizing-200x);
-    --sizing-icon-3x-large: var(--sizing-56x);
-    --sizing-icon-2x-large: var(--sizing-48x);
-    --sizing-icon-x-large: var(--sizing-44x);
-    --sizing-icon-large: var(--sizing-40x);
-    --sizing-icon-medium: var(--sizing-32x);
-    --sizing-icon-small: var(--sizing-24x);
-    --sizing-icon-x-small: var(--sizing-20x);
     --sizing-icon-2x-small: var(--sizing-18x);
+    --sizing-icon-x-small: var(--sizing-20x);
+    --sizing-icon-small: var(--sizing-24x);
+    --sizing-icon-medium: var(--sizing-32x);
+    --sizing-icon-large: var(--sizing-40x);
+    --sizing-icon-x-large: var(--sizing-44x);
+    --sizing-icon-2x-large: var(--sizing-48x);
+    --sizing-icon-3x-large: var(--sizing-56x);
+    --sizing-interactive-x-small: var(--sizing-32x); /** Brukes på height på alle interaktive elementer */
+    --sizing-interactive-small: var(--sizing-32x); /** Brukes på height på alle interaktive elementer */
+    --sizing-interactive-medium: var(--sizing-40x); /** Brukes på height på alle interaktive elementer */
+    --sizing-interactive-large: var(--sizing-48x); /** Brukes på height på alle interaktive elementer */
+    --sizing-interactive-x-large: var(--sizing-56x); /** Brukes på height på alle interaktive elementer */
     --font-size-2x-small: var(--dimension-3x); /** 12 px */
     --font-size-x-small: var(--dimension-3-5x); /** 14 px */
     --font-size-small: var(--dimension-4x); /** 16 px */
@@ -2004,27 +2030,32 @@
     --sizing-2x-large: var(--dimension-22x);
     --sizing-device-page-min-width: var(--sizing-390x);
     --sizing-device-page-max-width: var(--sizing-763x);
-    --sizing-device-content-max-width-x-large: var(--sizing-2560x);
-    --sizing-device-content-max-width-large: var(--sizing-1800x);
-    --sizing-device-content-max-width-medium: var(--sizing-600x);
-    --sizing-device-content-max-width-small: var(--sizing-496x);
     --sizing-device-content-max-width-x-small: var(--sizing-496x);
+    --sizing-device-content-max-width-small: var(--sizing-496x);
+    --sizing-device-content-max-width-medium: var(--sizing-600x);
+    --sizing-device-content-max-width-large: var(--sizing-1800x);
+    --sizing-device-content-max-width-x-large: var(--sizing-2560x);
+    --sizing-card-link-card-height-x-large-min-height: var(--sizing-124x);
+    --sizing-card-link-card-height-x-large-max-height: var(--sizing-180x);
     --sizing-brand-logo-medium: var(--sizing-72x);
     --sizing-brand-illustration-medium: var(--sizing-40x);
     --sizing-image-x-small: var(--sizing-56x);
     --sizing-image-small: var(--sizing-112x);
     --sizing-image-medium: var(--sizing-240x);
     --sizing-image-large: var(--sizing-352x);
-    --sizing-card-link-card-height-x-large-min-height: var(--sizing-124x);
-    --sizing-card-link-card-height-x-large-max-height: var(--sizing-180x);
-    --sizing-icon-3x-large: var(--sizing-48x);
-    --sizing-icon-2x-large: var(--sizing-40x);
-    --sizing-icon-x-large: var(--sizing-36x);
-    --sizing-icon-large: var(--sizing-32x);
-    --sizing-icon-medium: var(--sizing-28x);
-    --sizing-icon-small: var(--sizing-24x);
-    --sizing-icon-x-small: var(--sizing-20x);
     --sizing-icon-2x-small: var(--sizing-18x);
+    --sizing-icon-x-small: var(--sizing-20x);
+    --sizing-icon-small: var(--sizing-24x);
+    --sizing-icon-medium: var(--sizing-28x);
+    --sizing-icon-large: var(--sizing-32x);
+    --sizing-icon-x-large: var(--sizing-36x);
+    --sizing-icon-2x-large: var(--sizing-40x);
+    --sizing-icon-3x-large: var(--sizing-48x);
+    --sizing-interactive-x-small: var(--sizing-32x); /** Brukes på height på alle interaktive elementer */
+    --sizing-interactive-small: var(--sizing-32x); /** Brukes på height på alle interaktive elementer */
+    --sizing-interactive-medium: var(--sizing-40x); /** Brukes på height på alle interaktive elementer */
+    --sizing-interactive-large: var(--sizing-48x); /** Brukes på height på alle interaktive elementer */
+    --sizing-interactive-x-large: var(--sizing-56x); /** Brukes på height på alle interaktive elementer */
     --font-size-2x-small: var(--dimension-3x); /** 12 px */
     --font-size-x-small: var(--dimension-3-5x); /** 14 px */
     --font-size-small: var(--dimension-4x); /** 16 px */
@@ -2238,19 +2269,19 @@
     --sizing-2x-large: var(--dimension-22x);
     --sizing-device-page-min-width: var(--sizing-320x);
     --sizing-device-page-max-width: var(--sizing-389x);
-    --sizing-device-content-max-width-x-large: var(--sizing-2560x);
-    --sizing-device-content-max-width-large: var(--sizing-1800x);
-    --sizing-device-content-max-width-medium: var(--sizing-366x);
-    --sizing-device-content-max-width-small: var(--sizing-496x);
     --sizing-device-content-max-width-x-small: var(--sizing-496x);
+    --sizing-device-content-max-width-small: var(--sizing-496x);
+    --sizing-device-content-max-width-medium: var(--sizing-366x);
+    --sizing-device-content-max-width-large: var(--sizing-1800x);
+    --sizing-device-content-max-width-x-large: var(--sizing-2560x);
+    --sizing-card-link-card-height-x-large-min-height: var(--sizing-120x);
+    --sizing-card-link-card-height-x-large-max-height: var(--sizing-160x);
     --sizing-brand-logo-medium: var(--sizing-64x);
     --sizing-brand-illustration-medium: var(--sizing-24x);
     --sizing-image-x-small: var(--sizing-48x);
     --sizing-image-small: var(--sizing-108x);
     --sizing-image-medium: var(--sizing-200x);
     --sizing-image-large: var(--sizing-320x);
-    --sizing-card-link-card-height-x-large-min-height: var(--sizing-120x);
-    --sizing-card-link-card-height-x-large-max-height: var(--sizing-160x);
     --sizing-icon-3x-large: var(--sizing-48x);
     --sizing-icon-2x-large: var(--sizing-40x);
     --sizing-icon-x-large: var(--sizing-36x);
@@ -2259,6 +2290,11 @@
     --sizing-icon-small: var(--sizing-24x);
     --sizing-icon-x-small: var(--sizing-20x);
     --sizing-icon-2x-small: var(--sizing-18x);
+    --sizing-interactive-x-small: var(--sizing-32x); /** Brukes på height på alle interaktive elementer */
+    --sizing-interactive-small: var(--sizing-32x); /** Brukes på height på alle interaktive elementer */
+    --sizing-interactive-medium: var(--sizing-40x); /** Brukes på height på alle interaktive elementer */
+    --sizing-interactive-large: var(--sizing-48x); /** Brukes på height på alle interaktive elementer */
+    --sizing-interactive-x-large: var(--sizing-56x); /** Brukes på height på alle interaktive elementer */
     --font-size-2x-small: var(--dimension-3x); /** 12 px */
     --font-size-x-small: var(--dimension-3-5x); /** 14 px */
     --font-size-small: var(--dimension-4x); /** 16 px */
