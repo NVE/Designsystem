@@ -8,7 +8,7 @@ import '../nve-icon/nve-icon.component';
 /**
  * Denne komponenten er ment å brukes som hovednavigasjon på sider, for eksempel transportside (i motsetning til `nve-link-card`, som er mindre og brukes der navigasjonen ikke er hovedfokus).
  *
- * Komponenten brukes i grid-oppsett, har minimum høyde, og støtter enten dekorativt ikon (angis via path) eller tilleggstekst (maks 3 linjer, trunkeres automatisk) – aldri begge samtidig.
+ * Komponenten brukes i grid-oppsett, har minimum høyde, og støtter dekorativt ikon (angis via path) og/eller tilleggstekst. Tilleggstekst trunkeres ikke.
  *
  * Ikon angis med `iconPath`-prop og rendres automatisk med aria-hidden. Bruk kun illustrasjonsikoner fra NVE.
  *
@@ -26,13 +26,16 @@ export default class NveNavigationCard extends LitElement implements INveCompone
   /** Tittel som vises øverst på kortet (må settes) */
   @property({ type: String }) label = '';
 
+  /** Overskriftsnivå for tittelen */
+  @property({ type: String }) headingLevel: 'h2' | 'h3' = 'h2';
+
   /**
    * Lenke for navigasjon (må settes for at kortet skal være klikkbart).
    * Hvis du bruker komponenten uten å wrappe den i et rammeverks-router-element (f.eks. Vue Router eller React Router), må `href` settes.
    */
   @property({ type: String }) href = '';
 
-  /** Ekstratekst som vises under tittelen (maks 3 linjer, trunkeres) */
+  /** Ekstratekst som vises under tittelen */
   @property({ type: String }) additionalText: string | undefined = undefined;
 
   /** Definerer hva som skjer når kortet klikkes: 'internal' (intern lenke), 'download' (nedlasting), 'external' (ekstern lenke) */
@@ -64,21 +67,30 @@ export default class NveNavigationCard extends LitElement implements INveCompone
    * Viser ikon (hvis iconPath), tittel og ev. additionalText.
    */
   private renderContent() {
+    const heading =
+      this.headingLevel === 'h3'
+        ? html`<h3 part="label" class="navigation-card__label">${this.label}</h3>`
+        : html`<h2 part="label" class="navigation-card__label">${this.label}</h2>`;
+
     return html`
       <div part="content" class="navigation-card__content">
-        ${this.iconPath
-          ? html`<img
-              part="leading-icon"
-              src="${this.iconPath}"
-              alt=""
-              aria-hidden="true"
-              class="navigation-card__icon"
-            />`
-          : nothing}
-        <h2 part="label" class="navigation-card__label">${this.label}</h2>
-        ${!this.iconPath && this.additionalText
-          ? html`<p part="additional-text" class="navigation-card__additional-text">${this.additionalText}</p>`
-          : nothing}
+        ${
+          this.iconPath
+            ? html`<img
+                part="leading-icon"
+                src="${this.iconPath}"
+                alt=""
+                aria-hidden="true"
+                class="navigation-card__icon"
+              />`
+            : nothing
+        }
+        ${heading}
+        ${
+          this.additionalText
+            ? html`<p part="additional-text" class="navigation-card__additional-text">${this.additionalText}</p>`
+            : nothing
+        }
       </div>
       <nve-icon aria-hidden="true" name="${this.getIconName()}" class="navigation-card__arrow" />
     `;
