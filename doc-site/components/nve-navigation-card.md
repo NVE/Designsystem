@@ -26,12 +26,13 @@ Under finner du eksempler på vanlige brukstilfeller for `nve-navigation-card`.
 
 ### Tittel
 
-Tittel vises alltid øverst i kortet, og under ikon dersom ikon er lagt inn med `iconPath`. Tittelen er det viktigste innholdet og bør være kort og beskrivende.
+Tittel vises alltid øverst i kortet, og under ikon dersom ikon er lagt inn med `iconPath`. Tittelen er det viktigste innholdet og bør være kort og beskrivende. Tittelen rendres som `<h2>` som standard. Sett `headingLevel="h3"` dersom kortet ligger under en `<h2>` i sidestrukturen.
 
 <CodeExamplePreview>
 
 ```html
 <nve-navigation-card href="#" label="Tittel" />
+<nve-navigation-card href="#" label="Undertittel" headingLevel="h3" />
 ```
 
 </CodeExamplePreview>
@@ -59,22 +60,6 @@ Du kan legge til en ekstra tekst under hovedlenkens overskrift ved å bruke `add
   href="#"
   label="Om hydrologisk avdeling"
   additionalText="Norges vassdrags- og energidirektorat er nasjonal faginstitusjon i hydrologi."
-/>
-```
-
-</CodeExamplePreview>
-
-### Med lang tilleggstekst
-
-Tilleggstekst trunkeres ikke, og kortet vokser i høyden etter innholdet.
-
-<CodeExamplePreview>
-
-```html
-<nve-navigation-card
-  href="#"
-  label="Vannkraft i Norge"
-  additionalText="Norge er verdens sjette største produsent av vannkraft, og nesten all norsk strømproduksjon kommer fra vannkraftverk. Vannkraften utnytter høydeforskjeller i elver og innsjøer til å produsere ren og fornybar energi. NVE forvalter Norges vannressurser og har ansvar for å regulere og overvåke kraftproduksjonen i landet."
 />
 ```
 
@@ -206,6 +191,6 @@ På denne måten beholdes mest funksjonalitet og styling fra `nve-navigation-car
 
 ## Tilgjengelighet
 
-- **Tittel (`label`-feltet) rendres som `<h2>`** for å sikre god semantikk og tilgjengelighet. Dette gjør det enklere for brukere med skjermleser å navigere mellom hovedseksjoner på siden. Hvis du har flere navigation-cards på samme side, vil de automatisk utgjøre en oversiktlig seksjonsstruktur.
+- **Tittel (`label`-feltet) rendres som `<h2>` som standard**, men kan rendres som `<h3>` ved å sette `headingLevel="h3"`. Velg nivået som passer inn i sidestrukturen, uten å hoppe over overskriftsnivåer.
 - Komponentet rendres som `<a>` hvis det ikke ligger inni en lenke, og som `<div>` hvis det pakkes inn i en `<a>` (for å unngå nestede lenker).
 - Understrek (text-decoration) på wrapper-`<a>` fjernes av designsystemet ved hjelp av en regel i `global.css` (`a:has(nve-navigation-card) { text-decoration: unset; }`). Fokusringen og border-radius på wrapperen håndteres også globalt, slik at lenker som wrapper `nve-navigation-card` og `nve-link-card` får et konsistent uttrykk uten egen klasse.

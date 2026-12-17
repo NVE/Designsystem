@@ -13,6 +13,7 @@ describe('nve-navigation-card', () => {
   it('should render with default properties', async () => {
     const el = await fixture<NveNavigationCard>(html`<nve-navigation-card label="Tittel"></nve-navigation-card>`);
     expect(el.label).toBe('Tittel');
+    expect(el.headingLevel).toBe('h2');
     expect(el.iconPath).toBeUndefined();
     expect(el.additionalText).toBeUndefined();
   });
@@ -22,6 +23,16 @@ describe('nve-navigation-card', () => {
     const h2 = el.shadowRoot?.querySelector('h2[part="label"]');
     expect(h2).not.toBeNull();
     expect(h2?.textContent).toContain('Tittel');
+  });
+
+  it('should render label as h3 when headingLevel is h3', async () => {
+    const el = await fixture<NveNavigationCard>(
+      html`<nve-navigation-card label="Tittel" headingLevel="h3"></nve-navigation-card>`
+    );
+    const h3 = el.shadowRoot?.querySelector('h3[part="label"]');
+    expect(h3).not.toBeNull();
+    expect(h3?.textContent).toContain('Tittel');
+    expect(el.shadowRoot?.querySelector('h2[part="label"]')).toBeNull();
   });
 
   it('should render additionalText when iconPath is not set', async () => {

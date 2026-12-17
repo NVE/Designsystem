@@ -26,6 +26,9 @@ export default class NveNavigationCard extends LitElement implements INveCompone
   /** Tittel som vises øverst på kortet (må settes) */
   @property({ type: String }) label = '';
 
+  /** Overskriftsnivå for tittelen */
+  @property({ type: String }) headingLevel: 'h2' | 'h3' = 'h2';
+
   /**
    * Lenke for navigasjon (må settes for at kortet skal være klikkbart).
    * Hvis du bruker komponenten uten å wrappe den i et rammeverks-router-element (f.eks. Vue Router eller React Router), må `href` settes.
@@ -64,6 +67,11 @@ export default class NveNavigationCard extends LitElement implements INveCompone
    * Viser ikon (hvis iconPath), tittel og ev. additionalText.
    */
   private renderContent() {
+    const heading =
+      this.headingLevel === 'h3'
+        ? html`<h3 part="label" class="navigation-card__label">${this.label}</h3>`
+        : html`<h2 part="label" class="navigation-card__label">${this.label}</h2>`;
+
     return html`
       <div part="content" class="navigation-card__content">
         ${
@@ -77,7 +85,7 @@ export default class NveNavigationCard extends LitElement implements INveCompone
               />`
             : nothing
         }
-        <h2 part="label" class="navigation-card__label">${this.label}</h2>
+        ${heading}
         ${
           this.additionalText
             ? html`<p part="additional-text" class="navigation-card__additional-text">${this.additionalText}</p>`
