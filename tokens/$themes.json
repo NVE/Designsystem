@@ -2077,7 +2077,10 @@
       "color.shadows.medium-emphasis": "7f60176734fa37383e86fb9b1b64a54b27849839",
       "color.shadows.high-emphasis": "58af379240b336c443cf382cb0350883f11d4a8f",
       "color.shadows.x-high-emphasis": "13bee0ea1b806a38091c7e069f59566ee154dd16",
-      "color.neutrals.foreground.black": "2cd4bc8582a33232af45cd46ff3e8ae6a0cddb09"
+      "color.neutrals.foreground.black": "2cd4bc8582a33232af45cd46ff3e8ae6a0cddb09",
+      "color.dangerlevel.foreground.black": "434323fa993cf353bb58c41ca6216552dbd51e98",
+      "color.dangerlevel.foreground.white": "4fb5888ddf6cd96b5fc2effad60b1169d7ff3f02",
+      "color.dangerlevel.foreground.neutral": "0f804dc21283d76710a53ddf66ee8cf6b1e8b8af"
     },
     "group": "Theme"
   },
@@ -2454,7 +2457,10 @@
       "color.shadows.medium-emphasis": "7f60176734fa37383e86fb9b1b64a54b27849839",
       "color.shadows.high-emphasis": "58af379240b336c443cf382cb0350883f11d4a8f",
       "color.shadows.x-high-emphasis": "13bee0ea1b806a38091c7e069f59566ee154dd16",
-      "color.neutrals.foreground.black": "2cd4bc8582a33232af45cd46ff3e8ae6a0cddb09"
+      "color.neutrals.foreground.black": "2cd4bc8582a33232af45cd46ff3e8ae6a0cddb09",
+      "color.dangerlevel.foreground.black": "434323fa993cf353bb58c41ca6216552dbd51e98",
+      "color.dangerlevel.foreground.white": "4fb5888ddf6cd96b5fc2effad60b1169d7ff3f02",
+      "color.dangerlevel.foreground.neutral": "0f804dc21283d76710a53ddf66ee8cf6b1e8b8af"
     },
     "group": "Theme"
   },

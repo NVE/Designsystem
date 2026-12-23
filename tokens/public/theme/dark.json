@@ -707,6 +707,18 @@
             "$type": "color",
             "$value": "{color-shades.functional.neutralgrey.999}"
           }
+        },
+        "black": {
+          "$type": "color",
+          "$value": "{color-shades.functional.neutralgrey.999}"
+        },
+        "white": {
+          "$type": "color",
+          "$value": "{color-shades.functional.neutralgrey.000}"
+        },
+        "neutral": {
+          "$type": "color",
+          "$value": "{color-shades.functional.charcoal.400}"
         }
       }
     },
