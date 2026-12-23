@@ -577,11 +577,11 @@
         "default": {
           "level1": {
             "$type": "color",
-            "$value": "{color-shades.functional.green.500}"
+            "$value": "{color-shades.functional.green.600}"
           },
           "level2": {
             "$type": "color",
-            "$value": "{color-shades.functional.yellow.500}"
+            "$value": "{color-shades.functional.yellow.600}"
           },
           "level3": {
             "$type": "color",
