@@ -119,6 +119,11 @@
           "$type": "color",
           "$value": "{color-shades.functional.neutralgrey.000}",
           "$description": "Fargen forblir hvit i darkmode"
+        },
+        "black": {
+          "$type": "color",
+          "$value": "{color-shades.functional.neutralgrey.999}",
+          "$description": "Fargen forblir svart i darkmode"
         }
       },
       "border": {
