@@ -710,15 +710,18 @@
         },
         "black": {
           "$type": "color",
-          "$value": "{color-shades.functional.neutralgrey.999}"
+          "$value": "{color-shades.functional.neutralgrey.999}",
+          "$description": "Fargen forblir svart i darkmode"
         },
         "white": {
           "$type": "color",
-          "$value": "{color-shades.functional.neutralgrey.000}"
+          "$value": "{color-shades.functional.neutralgrey.000}",
+          "$description": "Fargen forblir hvit i darkmode"
         },
         "neutral": {
           "$type": "color",
-          "$value": "{color-shades.functional.charcoal.700}"
+          "$value": "{color-shades.functional.charcoal.700}",
+          "$description": "Brukes i grafikk for Varsom"
         }
       }
     },
